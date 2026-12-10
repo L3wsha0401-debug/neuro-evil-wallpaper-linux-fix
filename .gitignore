@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pkg
+*.tex
+*.jpg
+*.png
